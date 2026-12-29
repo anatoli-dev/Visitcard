@@ -1,6 +1,6 @@
 /* Чтобы padding не раздувал ширину блоков */
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
@@ -83,7 +83,22 @@ body {
 } 
 }
 
-/* Легкий отклик при нажатии пальцем на телефоне */
+@media (hover: none) {
+  .btn-whatsapp:active {
+    background-color: #25D366;
+    color: #fff;
+    border-color: #25D366;
+  }
+  .btn-github:active {
+    background-color: #24292f;
+    color: #fff;
+  }
+  .btn-accent:active {
+    background-color: #2563eb;
+    color: #fff;
+  }
+}
+
 .btn:active {
   transform: scale(0.98);
 }
