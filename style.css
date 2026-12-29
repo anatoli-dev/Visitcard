@@ -84,7 +84,8 @@ body {
 }
 
 @media (hover: none) {
-  .btn-whatsapp:active {
+  .btn-whatsapp:active,
+  .btn-whatsapp.is-pressed {
     background-color: #25D366;
     color: #fff;
     border-color: #25D366;

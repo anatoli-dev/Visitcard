@@ -26,6 +26,13 @@
     Сделано на HTML и CSS • 2026
   </footer>
 </main>
-    
+<script>
+  document.querySelectorAll('.btn').forEach(btn => {
+    btn.addEventListener('touchstart', () => {
+      btn.classList.add('is-pressed');
+      setTimeout(() => btn.classList.remove('is-pressed'), 300);
+    }, { passive: true });
+  });
+</script>   
 </body>
 </html>
