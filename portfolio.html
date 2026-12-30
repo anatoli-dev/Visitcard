@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — Anatoli Wassiliev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Мои проекты</h1>
+    <p class="subtitle">Сайты и веб-приложения, которые я разработал</p>
+
+    <div class="links">
+      <!-- Карточка первого проекта -->
+      <div class="project-card">
+        <h3>Сайт-визитка (Visitcard)</h3>
+        <p>Адаптивная страница-визитка с прямыми ссылками для связи. Сверстана с нуля на HTML5 и CSS3 с оптимизацией отклика кнопок под iOS и деплоем на GitHub Pages.</p>
+        <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-github">Смотреть код на GitHub</a>
+      </div>
+
+      <!-- Кнопка возврата на главную -->
+      <a href="index.html" class="btn btn-accent">← Назад на главную</a>
+    </div>
+
+    <footer class="footer">
+      Сделано на HTML и CSS • 2026
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('touchstart', () => {}, { passive: true });
+    });
+  </script>
+</body>
+</html>

@@ -109,3 +109,25 @@ body {
   font-size: 13px;
   color: #9ca3af;
 }
+
+/* Карточка проекта на странице Портфолио */
+.project-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.project-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+}
+
+.project-card p {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4b5563;
+}
