@@ -6,16 +6,26 @@
 }
 
 body {
+  padding: 30px;
   font-family: system-ui, -apple-system, sans-serif;
-  background-color: #000206;
-  color: #1f2937;
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.55)),
+    url("IT.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
   line-height: 1.5;
+  /* background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px); */
 }
+
 
 /* Тот самый главный контейнер */
 .container {
   max-width: 440px;
-  margin: 40px auto; /* 40px сверху/снизу, по бокам авто-центрирование */
+  margin: 80px auto; /* 40px сверху/снизу, по бокам авто-центрирование */
   padding: 32px 24px;
   background-color: #ffffff;
   border-radius: 20px;
