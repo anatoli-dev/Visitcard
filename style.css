@@ -47,7 +47,7 @@ body {
 .links {
   display: flex;
   flex-direction: column;
-  gap: 12px; /* Расстояние между кнопками */
+  gap: 13px; /* Расстояние между кнопками */
 }
 
 .btn {
