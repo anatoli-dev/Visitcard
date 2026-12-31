@@ -110,13 +110,13 @@ body {
   color: #9ca3af;
 }
 
-/* Карточка проекта на странице Портфолио */
+/* Карточки проекта на странице Портфолио */
 .project-card {
   background-color: #ffffff;
   border: 1px solid #e5e7eb;
   border-radius: 12px;
   padding: 20px;
-  text-align: left;
+  text-align: center;
   margin-bottom: 12px;
 }
 
@@ -130,4 +130,19 @@ body {
   font-size: 14px;
   line-height: 1.5;
   color: #4b5563;
+}
+
+
+.project-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.project-links .btn {
+  flex: 1;
+  margin-bottom: 0;
+  padding: 12px 10px;
+  font-size: 14px;
+  text-align: center;
 }
