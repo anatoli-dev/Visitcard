@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Card-Anatoli Wassiliev</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+<!-- Переключатель языков -->
+  <nav class="lang-switcher" aria-label="Language switcher">
+    <a href="index.html" class="lang-btn">DE</a>
+    <a href="index-en.html" class="lang-btn active">EN</a>
+    <a href="index-ru.html" class="lang-btn">RU</a>
+  </nav>
+
+<!-- Аватар и шапка -->
+  <img src="Pass.jpg" alt="Моё фото" class="avatar">
+  <h1 class="name">Anatoli Wassiliev</h1>
+  <p class="bio">
+  Junior Frontend-Developer. Lerning HTML &amp; CSS, passionate about coffee, minimalism, running, cycling and strength training.</p>
+
+<!-- Список кнопок-ссылок -->
+  <div class="links">
+    <a href="https://wa.me/+491707415119" target="_blank" rel="noopener" class="btn btn-whatsapp">Message on WhatsApp</a>
+    <a href="https://github.com/anatoli-dev" target="_blank" rel="noopener" class="btn btn-github">GitHub Projects</a>
+    <a href="portfolio.html" target="_blank" rel="noopener" class="btn btn-portfolio">Portfolio</a>
+    <a href="mailto:anatoli.wassiliev@gmail.com" target="_blank" rel="noopener" class="btn btn-accent">Send an Email</a>
+    </div>
+
+  <footer class="footer">
+    &copy; 2027 Anatoli-dev &bull; Built with HTML, CSS &amp; JavaScript
+  </footer>
+</main>
+<script>
+  document.querySelectorAll('.btn').forEach(btn => {
+    btn.addEventListener('touchstart', () => {
+      btn.classList.add('is-pressed');
+      setTimeout(() => btn.classList.remove('is-pressed'), 300);
+    }, { passive: true });
+  });
+</script>   
+</body>
+</html>
