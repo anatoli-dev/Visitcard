@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Anatoli Wassiliev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <!-- Переключатель языков -->
+    <nav class="lang-switcher" aria-label="Language switcher">
+      <a href="portfolio-de.html" class="lang-btn active">DE</a>
+      <a href="portfolio-en.html" class="lang-btn">EN</a>
+      <a href="portfolio-ru.html" class="lang-btn">RU</a>
+    </nav>
+
+    <h1>Meine Projekte</h1>
+    <p class="subtitle">Websites und Webanwendungen, die ich entwickelt habe<p>
+
+    <div class="links">
+      <!-- Карточка первого проекта -->
+      <div class="project-card">
+        <h3>Visitenkarte-Website (Visitcard)</h3>
+        <p>Responsive Visitenkarteseite mit direkten Kontaktlinks. Von Grund auf mit HTML5 und CSS3 entwickelt, inklusive iOS-Touch-Optimierung und Deployment auf GitHub Pages.</p>
+        <a href="https://github.com/anatoli-dev/Visitcard" target="_blank" rel="noopener" class="btn btn-github">Смотреть код на GitHub</a>
+      </div>
+
+      <!-- Карточка второго проекта -->
+      <div class="project-card">
+        <h3>Name des zweiten Projekts</h3>
+        <p>Kurze Beschreibung des zweiten Projekts und der verwendeten Technologien.</p>
+        <div class="project-links">
+          <a href="https://Ссылка на сайт" target="_blank" rel="noopener" class="btn btn-portfolio">Website öffnen</a>
+          <a href="https://Ссылка на Github" target="_blank" rel="noopener" class="btn btn-github">Code auf GitHub</a>
+        </div>
+      </div>
+
+
+      <!-- Кнопка возврата на главную -->
+      <a href="index-de.html" class="btn btn-portfolio">← Zurück zur Startseite</a>
+    </div>
+
+    <footer class="footer">
+      &copy; 2027 Anatoli-dev &bull; Built with HTML, CSS &amp; JavaScript
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('touchstart', () => {}, { passive: true });
+    });
+  </script>
+</body>
+</html>
